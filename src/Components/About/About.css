@@ -1,0 +1,76 @@
+.about {
+  max-width: 1200px;
+  margin: 60px auto;
+  background: #23263a;
+  border-radius: 24px;
+  box-shadow: 0 8px 40px 0 #00f0ff33, 0 1.5px 8px 0 #00000033;
+  padding: 48px 40px;
+  font-family: 'Saira', sans-serif;
+}
+
+.about-title h1 {
+  color: #00f0ff;
+  font-size: 2.4rem;
+  font-weight: 700;
+  margin-bottom: 24px;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.about-sections {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 48px;
+  margin-top: 24px;
+}
+
+.about-left {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.about-img {
+  width: 220px;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 18px;
+  box-shadow: 0 0 30px 0 #00f0ff44;
+  background: #23263a;
+  display: block;
+}
+
+.about-right {
+  flex: 2;
+  color: #fff;
+  font-size: 1.15rem;
+  line-height: 1.7;
+  font-family: 'Saira', sans-serif;
+  text-align: left;
+  padding: 0 10px;
+}
+
+@media (max-width: 900px) {
+  .about {
+    padding: 24px 8px;
+  }
+  .about-sections {
+    flex-direction: column;
+    gap: 24px;
+    text-align: center;
+  }
+  .about-right {
+    font-size: 1rem;
+    text-align: center;
+    padding: 0;
+  }
+  .about-img {
+    margin-bottom: 16px;}
+  }
+  .about,
+.hero.skills {
+  background: #23263a; /* or #181c24 for seamless look */
+  border-radius: 24px;
+  box-shadow: 0 8px 40px 0 #00f0ff22, 0 1.5px 8px 0 #00000022;
+}

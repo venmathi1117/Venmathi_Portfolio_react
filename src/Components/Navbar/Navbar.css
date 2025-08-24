@@ -1,0 +1,72 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 30px auto 0 auto;
+  max-width: 1200px;
+  padding: 24px 60px;
+  background: #23263a;
+  border-radius: 24px;
+  box-shadow: 0 4px 24px 0 #00f0ff22;
+  font-family: 'Saira', sans-serif;
+}
+
+.nav-logo {
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.3rem;
+  letter-spacing: 1px;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 40px;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.nav-menu li {
+  color: #bfc9d9;
+  cursor: pointer;
+  transition: color 0.2s;
+  padding: 6px 12px;
+  border-radius: 8px;
+}
+
+.nav-menu li.active,
+.nav-menu li:hover {
+  color: #00f0ff;
+  background: #23263a44;
+}
+
+.nav-connect {
+  padding: 12px 32px;
+  border-radius: 32px;
+  background: linear-gradient(90deg, #00f0ff 0%, #00cfff 100%);
+  color: #23263a;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 2px 12px 0 #00f0ff44;
+  transition: background 0.2s, color 0.2s, transform 0.2s;
+  border: none;
+  outline: none;
+}
+
+.nav-connect:hover {
+  background: #00f0ff;
+  color: #23263a;
+  transform: scale(1.05);
+}
+.nav-menu li a {
+  color: #fff;
+  text-decoration: none;
+  font-family: inherit;
+}
+
+.nav-menu li.active a,
+.nav-menu li:hover a {
+  color: #00f0ff;
+}

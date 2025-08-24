@@ -1,0 +1,141 @@
+.certificates-section {
+  max-width: 1200px;
+  margin: 60px auto;
+  background: #23263a;
+  border-radius: 24px;
+  box-shadow: 0 8px 40px 0 #00f0ff33, 0 1.5px 8px 0 #00000033;
+  padding: 48px 40px;
+  font-family: 'Saira', sans-serif;
+}
+
+.certificates-title {
+  color: #00f0ff;
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 32px;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.certificates-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 32px;
+  justify-items: center;
+  align-items: stretch;
+}
+
+.certificate-card {
+  background: #181c24;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px 0 #00f0ff22;
+  padding: 28px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  color: #fff;
+  width: 100%;         /* Make card fill the grid column */
+  height: 240px;       /* Fixed height for all cards */
+  transition: transform 0.3s, box-shadow 0.3s;
+  box-sizing: border-box;
+}
+.certificate-card h2 {
+  font-size: 1.2rem;
+  color: #00f0ff;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.certificate-card .issuer {
+  color: #bfc9d9;
+  font-size: 1rem;
+  margin-bottom: 6px;
+}
+
+.certificate-card .date {
+  color: #bfc9d9;
+  font-size: 0.95rem;
+  margin-bottom: 16px;
+}
+
+.view-btn {
+  margin-top: auto;
+  padding: 8px 20px;
+  border-radius: 20px;
+  background: transparent;
+  color: #00f0ff;
+  border: 2px solid #00f0ff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s, color 0.2s;
+  align-self: flex-end;
+}
+
+.view-btn:hover {
+  background: #00f0ff;
+  color: #23263a;
+}
+
+@media (max-width: 900px) {
+  .certificates-section {
+    padding: 24px 8px;
+  }
+  .certificates-grid {
+    gap: 18px;}
+  }
+  .modal-overlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+.modal-content {
+  background: #23263a;
+  padding: 32px;
+  border-radius: 18px;
+  max-width: 90vw;
+  max-height: 90vh;
+  overflow: auto;
+  color: #fff;
+  position: relative;
+}
+.modal-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin: 16px 0;
+  justify-items: center;
+}
+.modal-gallery embed,
+.modal-gallery img {
+  width: 400px;
+  height: 250px;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px 0 #00f0ff22;
+  background: #fff;
+}
+@media (max-width: 900px) {
+  .modal-gallery {
+    grid-template-columns: 1fr;
+  }
+  .modal-gallery embed,
+  .modal-gallery img {
+    width: 90vw;
+    height: 50vw;
+    min-width: 180px;
+    min-height: 120px;
+  }
+}
+.close-btn {
+  background: #00f0ff;
+  color: #23263a;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 24px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 16px;
+}
